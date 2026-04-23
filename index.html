@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRex Product Mockup | HMX</title>
+    <meta
+      name="description"
+      content="CRex is an explainable AI decision harness for mission-critical operations, built for human-machine teaming with tools for modeling expert reasoning, running simulations, and deploying auditable decision support."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Geist:wght@400;500;600;700&family=PT+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.184.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="#hero" aria-label="HMX home">
+            <img
+              class="brand-mark"
+              src="./assets/hmx-logo-rainbow.svg"
+              alt="HMX"
+            />
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+          >
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+
+          <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+            <a href="#product">Product</a>
+            <a href="#workflow">How It Works</a>
+            <a href="#use-cases">Use Cases</a>
+            <a href="#integrations">Integrations</a>
+            <a href="#governance">Security &amp; Governance</a>
+            <a href="#company">Company</a>
+            <a
+              class="button button-small button-primary"
+              href="#book-demo"
+              data-track="nav-book-demo"
+              >Book Demo</a
+            >
+          </nav>
+        </div>
+      </header>
+
+      <main id="main">
+        <section class="hero-section" id="hero">
+          <div class="hero-background" aria-hidden="true">
+            <div class="hero-orb hero-orb-left"></div>
+            <div class="hero-orb hero-orb-right"></div>
+            <div class="hero-lattice" data-hero-lattice>
+              <div class="hero-lattice-glow"></div>
+            </div>
+            <div class="hero-grid"></div>
+          </div>
+
+          <div class="container hero-layout">
+            <div class="hero-copy">
+              <div class="eyebrow">
+                HMX | CRex explainable AI harness
+              </div>
+              <h1>
+                Explainable decisions for mission-critical systems.
+              </h1>
+              <p class="hero-summary">
+                HMX's CRex decision harness helps industrial and regulated
+                teams model expert reasoning, test scenarios before deployment,
+                and deliver auditable AI recommendations into live systems.
+              </p>
+
+              <div class="hero-lower">
+                <div class="hero-actions">
+                  <a
+                    class="button button-primary"
+                    href="#book-demo"
+                    data-track="hero-book-demo"
+                    >Book a product demo</a
+                  >
+                  <a
+                    class="button button-secondary"
+                    href="#hero-signals"
+                    data-track="hero-see-how"
+                    >See how CRex works</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section hero-signals-section" id="hero-signals">
+          <div class="container">
+            <div class="hero-signals-grid">
+              <article class="hero-signal-card">
+                <span class="hero-signal-label">Includes</span>
+                <strong>Builder, Excel add-in, and enterprise runtime</strong>
+              </article>
+              <article class="hero-signal-card">
+                <span class="hero-signal-label">Decisions</span>
+                <strong>Explainable AI recommendations for human-machine teaming</strong>
+              </article>
+              <article class="hero-signal-card">
+                <span class="hero-signal-label">Governance</span>
+                <strong>Explainable paths with auditable human review</strong>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="product">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">Product Suite</div>
+                <h2>Software for modeling, simulation, deployment, and explainability.</h2>
+              </div>
+              <p>
+                CRex gives teams a clear path from expert logic to a live,
+                explainable AI decision harness across spreadsheet, workflow,
+                and enterprise runtime environments.
+              </p>
+            </div>
+
+            <div class="card-grid four-up">
+              <article class="suite-card">
+                <div class="suite-icon">01</div>
+                <h3>Cognitive Agent Builder</h3>
+                <p>
+                  Model goals, situations, causes, and actions in a structured
+                  cognitive AI map that captures expert reasoning and business logic.
+                </p>
+                <ul>
+                  <li>No-code/low-code knowledge modeling</li>
+                  <li>Goal-driven situational reasoning</li>
+                  <li>Inspectable logic for reviews</li>
+                </ul>
+              </article>
+
+              <article class="suite-card">
+                <div class="suite-icon">02</div>
+                <h3>CRex Add-in for Excel</h3>
+                <p>
+                  Build and test maps in spreadsheet workflows with formula tools,
+                  what-if simulation, and fast iteration for subject-matter teams.
+                </p>
+                <ul>
+                  <li>Graphical map editor in Excel</li>
+                  <li>Formula builder for assessors</li>
+                  <li>One-click simulation runs</li>
+                </ul>
+              </article>
+
+              <article class="suite-card">
+                <div class="suite-icon">03</div>
+                <h3>CRex Enterprise Runtime</h3>
+                <p>
+                  Deploy live AI decision support into dashboards, workflows,
+                  APIs, and connected systems without reducing everything to a
+                  custom project.
+                </p>
+                <ul>
+                  <li>Enterprise data and model orchestration</li>
+                  <li>Live assessments and recommendations</li>
+                  <li>Workflow and system integration</li>
+                </ul>
+              </article>
+
+              <article class="suite-card">
+                <div class="suite-icon">04</div>
+                <h3>Explainability Layer</h3>
+                <p>
+                  Make every AI recommendation defensible with natural-language
+                  reasoning traces, confidence context, and human review paths.
+                </p>
+                <ul>
+                  <li>Traceable recommendation paths</li>
+                  <li>Audit-ready decision rationale</li>
+                  <li>Human oversight built into the flow</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-emphasis" id="workflow">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">How It Works</div>
+                <h2>From expert reasoning to governed AI decision support.</h2>
+              </div>
+              <p>
+                CRex is built to move teams from knowledge capture to AI-assisted
+                deployment without losing visibility into how decisions are made.
+              </p>
+            </div>
+
+            <div class="workflow-grid">
+              <article class="workflow-step">
+                <span class="workflow-index">01</span>
+                <h3>Model</h3>
+                <p>Capture expert logic, goals, and situations in a cognitive AI map.</p>
+              </article>
+              <article class="workflow-step">
+                <span class="workflow-index">02</span>
+                <h3>Simulate</h3>
+                <p>Run what-if scenarios before anything influences live operations.</p>
+              </article>
+              <article class="workflow-step">
+                <span class="workflow-index">03</span>
+                <h3>Validate</h3>
+                <p>Review logic paths, uncertainty, and operational fit with domain teams.</p>
+              </article>
+              <article class="workflow-step">
+                <span class="workflow-index">04</span>
+                <h3>Deploy</h3>
+                <p>Push AI decision support into dashboards, workflows, APIs, and alerts.</p>
+              </article>
+              <article class="workflow-step">
+                <span class="workflow-index">05</span>
+                <h3>Explain</h3>
+                <p>Expose the reasoning path so users can trust, verify, and govern it.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="architecture">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">Architecture</div>
+                <h2>One cognitive AI architecture across modeling, simulation, and runtime deployment.</h2>
+              </div>
+              <p>
+                CRex brings expert knowledge, enterprise data, and multiple
+                reasoning methods into a single AI decision layer that can be
+                tested, governed, and deployed for human-machine teams.
+              </p>
+            </div>
+
+            <div class="architecture-board">
+              <div class="architecture-column">
+                <span class="architecture-label">Inputs</span>
+                <h3>Enterprise context</h3>
+                <ul>
+                  <li>Operational data</li>
+                  <li>Rules and formulas</li>
+                  <li>Existing models</li>
+                  <li>Expert knowledge</li>
+                </ul>
+              </div>
+              <div class="architecture-arrow" aria-hidden="true">→</div>
+              <div class="architecture-column">
+                <span class="architecture-label">Assessors</span>
+                <h3>Logic + models</h3>
+                <ul>
+                  <li>Rules and thresholds</li>
+                  <li>Bayesian and causal methods</li>
+                  <li>Third-party models</li>
+                  <li>Formula-driven calculations</li>
+                </ul>
+              </div>
+              <div class="architecture-arrow" aria-hidden="true">→</div>
+              <div class="architecture-column architecture-column-featured">
+                <span class="architecture-label">CRex Core</span>
+                <h3>Cognitive AI map runtime</h3>
+                <ul>
+                  <li>Goal-driven situational reasoning</li>
+                  <li>Action prioritization</li>
+                  <li>Simulation before production</li>
+                  <li>Explainable decision paths</li>
+                </ul>
+              </div>
+              <div class="architecture-arrow" aria-hidden="true">→</div>
+              <div class="architecture-column">
+                <span class="architecture-label">Outputs</span>
+                <h3>Live AI decision support</h3>
+                <ul>
+                  <li>Recommendations</li>
+                  <li>Guided workflow steps</li>
+                  <li>Dashboards and alerts</li>
+                  <li>API responses and audits</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="use-cases">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">Use Cases</div>
+                <h2>Applied in operations, compliance, and high-consequence workflows.</h2>
+              </div>
+              <p>
+                CRex supports human-machine teams that need AI recommendations
+                they can inspect, validate, and act on in environments where
+                context and accountability matter.
+              </p>
+            </div>
+
+            <div class="proof-grid">
+              <article class="proof-card">
+                <div class="proof-header">
+                  <span class="proof-industry">Oil Production</span>
+                  <strong>80% faster diagnosis and resolution</strong>
+                </div>
+                <h3>Low-flow diagnosis with guided intervention paths</h3>
+                <p>
+                  CRex ingests well telemetry and expert logic, models the
+                  situation chain, then recommends the next best action with a
+                  reasoning trace operators can review.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Data in</dt>
+                    <dd>Well telemetry, operating context, field expertise</dd>
+                  </div>
+                  <div>
+                    <dt>Output</dt>
+                    <dd>Prioritized root-cause path and recommended action</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="proof-card">
+                <div class="proof-header">
+                  <span class="proof-industry">Power Demand Response</span>
+                  <strong>43,000 situational assessments per day</strong>
+                </div>
+                <h3>Grid response with explainable situational awareness</h3>
+                <p>
+                  CRex evaluates forming grid situations, tests response options,
+                  and delivers AI recommendations into operational workflows
+                  without hiding the reasoning under a black-box score.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Data in</dt>
+                    <dd>Telemetry, demand signals, asset state data</dd>
+                  </div>
+                  <div>
+                    <dt>Output</dt>
+                    <dd>Situation assessments, action guidance, review context</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="proof-card">
+                <div class="proof-header">
+                  <span class="proof-industry">Trade Compliance</span>
+                  <strong>$2M suspect activity flagged in a single day</strong>
+                </div>
+                <h3>Explainable conduct and position monitoring</h3>
+                <p>
+                  CRex combines compliance logic, thresholds, and situational
+                  cues to identify suspect trade positions and show why a case was
+                  escalated.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Data in</dt>
+                    <dd>Trade positions, rules, conduct thresholds</dd>
+                  </div>
+                  <div>
+                    <dt>Output</dt>
+                    <dd>Escalation queue with rationale and review history</dd>
+                  </div>
+                </dl>
+              </article>
+
+              <article class="proof-card">
+                <div class="proof-header">
+                  <span class="proof-industry">Industrial H2O</span>
+                  <strong>3,000 control points assessed every 30 seconds</strong>
+                </div>
+                <h3>Process-quality assurance with accountable recommendations</h3>
+                <p>
+                  CRex continuously assesses plant conditions, links them to
+                  quality and risk goals, and recommends corrective actions while
+                  preserving a reviewable explanation trail.
+                </p>
+                <dl>
+                  <div>
+                    <dt>Data in</dt>
+                    <dd>Control points, thresholds, asset status, expert logic</dd>
+                  </div>
+                  <div>
+                    <dt>Output</dt>
+                    <dd>Continuous assessments and human-review action guidance</dd>
+                  </div>
+                </dl>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-emphasis" id="integrations">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">Integrations</div>
+                <h2>Fits into existing systems and workflows.</h2>
+              </div>
+              <p>
+                CRex connects to the systems, models, and operational surfaces
+                teams already use so explainable AI decision support can be
+                embedded where work happens.
+              </p>
+            </div>
+
+            <div class="integration-layout">
+              <div class="integration-list">
+                <span>Excel</span>
+                <span>APIs</span>
+                <span>Enterprise dashboards</span>
+                <span>Workflow tools</span>
+                <span>Rules engines</span>
+                <span>Third-party models</span>
+                <span>Azure functions</span>
+                <span>Operational data sources</span>
+              </div>
+              <div class="integration-copy">
+                <h3>CRex works with existing systems and models.</h3>
+                <p>
+                  CRex can sit between expert logic, enterprise systems, and
+                  end-user workflows to deliver an explainable AI decision
+                  harness without forcing a rip-and-replace implementation path.
+                </p>
+                <a
+                  class="text-link"
+                  href="#book-demo"
+                  data-track="see-architecture"
+                  >Request architecture walkthrough</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="governance">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">Security &amp; Governance</div>
+                <h2>Explainability and oversight built into the product.</h2>
+              </div>
+              <p>
+                CRex is built for teams that need transparent reasoning, review
+                paths, and auditable AI decision support for human-machine
+                teaming in high-consequence environments.
+              </p>
+            </div>
+
+            <div class="governance-grid">
+              <article class="governance-card">
+                <h3>Transparent reasoning</h3>
+                <p>
+                  Recommendations can be traced back to the goals, situations,
+                  causes, and assessors that influenced them.
+                </p>
+              </article>
+              <article class="governance-card">
+                <h3>Simulation before production</h3>
+                <p>
+                  Teams can test scenarios and validate logic before the runtime
+                  influences live decisions.
+                </p>
+              </article>
+              <article class="governance-card">
+                <h3>Human oversight by design</h3>
+                <p>
+                  CRex supports review flows and accountable action instead of
+                  vague autonomy claims.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="services">
+          <div class="container service-board">
+            <div>
+              <div class="section-kicker">Deployment Model</div>
+              <h2>Product first, deployment-ready.</h2>
+              <p>
+                CRex is the product: Builder, Excel add-in, enterprise runtime,
+                and explainability layer. Teams can start where the logic already
+                lives, validate the decision model, then move the same harness
+                into operational systems.
+              </p>
+            </div>
+
+            <div class="service-columns">
+              <article class="service-card">
+                <span class="service-label">Author</span>
+                <h3>Build the decision model</h3>
+                <p>
+                  Capture expert reasoning in Builder or Excel, simulate the
+                  operating scenarios, and validate the logic before deployment.
+                </p>
+              </article>
+              <article class="service-card">
+                <span class="service-label">Operate</span>
+                <h3>Run the harness in workflow</h3>
+                <p>
+                  Deploy governed AI decision support through APIs, dashboards,
+                  alerts, and human-review paths.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-emphasis company-section" id="company">
+          <div class="container company-layout">
+            <div>
+              <div class="section-kicker">Company</div>
+              <h2>Built by HMX for mission-critical environments.</h2>
+            </div>
+            <p>
+              HMX builds explainable AI decision software for human-machine
+              teaming in environments where reliability, accountability, and
+              human judgment matter.
+            </p>
+          </div>
+        </section>
+
+        <section class="section cta-section" id="book-demo">
+          <div class="container cta-panel">
+            <div>
+              <div class="section-kicker">Get Started</div>
+              <h2>See how CRex fits your workflow.</h2>
+              <p>
+                Book a product demo to review the CRex suite, see the operating
+                model, and explore how an explainable AI decision harness could
+                be deployed in your environment.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a
+                class="button button-primary"
+                href="mailto:ai@hmx.ai?subject=CRex%20Product%20Demo"
+                data-track="footer-book-demo"
+                >Book a product demo</a
+              >
+              <a
+                class="button button-secondary"
+                href="mailto:ai@hmx.ai?subject=CRex%20Architecture%20Walkthrough"
+                data-track="footer-architecture"
+                >Request architecture walkthrough</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <img
+              class="footer-mark"
+              src="./assets/hmx-logo-rainbow.svg"
+              alt="HMX"
+            />
+            <div>
+              <strong>HMX</strong>
+              <p>Explainable AI decision harness for mission-critical operations</p>
+            </div>
+          </div>
+          <p class="footer-note">
+            Builder, Excel add-in, enterprise runtime, and explainability layer.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+    <script type="module" src="./hero-lattice.js"></script>
+  </body>
+</html>

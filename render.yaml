@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hmx-2-0
+    runtime: static
+    buildCommand: echo "Static site ready"
+    staticPublishPath: .
